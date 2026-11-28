@@ -21,7 +21,7 @@ export default function Home() {
         ¿Te llegó un link de cobro? Ábrelo para pagar tu fiado. Consulta una reputación en{" "}
         <code>/reputacion/&lt;wallet&gt;</code>.
       </p>
-      <Link className="btn btn-ghost" href="https://github.com" target="_blank">
+      <Link className="btn btn-ghost" href="https://github.com/Trejo14/caja-viva" target="_blank">
         Código en GitHub
       </Link>
     </div>

@@ -77,7 +77,7 @@ Errores: `OverLimit`, `OverAgentCap`, `Unauthorized` (además de `ZeroAmount`, `
 - Llaves de: Anthropic (Claude), ElevenLabs y Firecrawl. Twilio es opcional.
 
 ```bash
-git clone <este repo> && cd caja-viva
+git clone https://github.com/Trejo14/caja-viva.git && cd caja-viva
 npm install                 # workspaces: shared, web, backend
 ```
 
