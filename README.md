@@ -27,7 +27,7 @@ No necesitas compilar nada para probar la app en un celular **Android**:
 2. **Instala el APK:**
    - Abre el archivo descargado desde la barra de notificaciones o la carpeta **Descargas**.
    - Si Android pide permiso para instalar desde el navegador, toca **Configuración** → activa **Confiar en esta fuente / Permitir desde esta fuente** y confirma **Instalar**.
-   - Si aparece el aviso de *Play Protect* (por ser un APK de hackathon fuera de Google Play), toca **Más detalles** → **Instalar de todas formas**.
+   - Si aparece el aviso de *Play Protect*  toca **Más detalles** → **Instalar de todas formas**.
 3. **Abre Caja Viva y acepta el micrófono:**
    - Concede el permiso de **Micrófono** al iniciar. El APK ya viene preconfigurado con el backend en Railway, la web en Vercel y la **tienda de demo en Solana Devnet** (`EZfzjqgu3REkwFWTAMEZEkhuLFcRC61NFB8MFiwmWDzm`).
 4. **Para escanear y pagar en la demo (Solana Devnet):**
