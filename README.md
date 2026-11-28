@@ -8,7 +8,11 @@ El tendero dice *“cóbrale 45 pesos”* y aparece un QR de Solana Pay; al paga
 |---|---|
 | **Program ID (devnet)** | [`HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1`](https://explorer.solana.com/address/HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1?cluster=devnet) |
 | **Demo en vivo (web)** | [`https://caja-viva-ten.vercel.app`](https://caja-viva-ten.vercel.app) |
-| **APK Android** | _pendiente: link de EAS Build_ |
+| **Backend API (Railway)** | [`https://backend-production-315dedc8.up.railway.app`](https://backend-production-315dedc8.up.railway.app) |
+| **APK Android** | [`Descargar APK (EAS Build)`](https://expo.dev/artifacts/eas/mt8u_Gj16t_EyMFgv08mSds5yAwyiDwiFHXnmM7Dw7c.apk) · [Ver build en Expo](https://expo.dev/accounts/asapadolfs-team/projects/caja-viva/builds/7ff85986-b0f0-4938-b7ea-28ed11ec61d6) |
+| **Tienda demo (devnet)** | [`EZfzjqgu3REkwFWTAMEZEkhuLFcRC61NFB8MFiwmWDzm`](https://explorer.solana.com/address/EZfzjqgu3REkwFWTAMEZEkhuLFcRC61NFB8MFiwmWDzm?cluster=devnet) |
+| **Demo pagar fiado (Don Beto)** | [`/pagar/.../Don Beto`](https://caja-viva-ten.vercel.app/pagar/EZfzjqgu3REkwFWTAMEZEkhuLFcRC61NFB8MFiwmWDzm/CYcorS7QF3EsRvyNuPXexE1iyefu6LeZ6hbgiifUeqg1) |
+| **Demo reputación (Doña Rosa)** | [`/reputacion/.../Doña Rosa`](https://caja-viva-ten.vercel.app/reputacion/C4Asc9fFpeTEe3iofND2jggwhfkiyzKETzMAQmvFeXhd) |
 | **Licencia** | [MIT](LICENSE) |
 
 ---
