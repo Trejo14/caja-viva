@@ -1,0 +1,23 @@
+{
+  "nota": "Precios de referencia aproximados en MXN para cuando Firecrawl no está disponible.",
+  "productos": [
+    { "nombre": "Refresco de cola", "presentacion": "600 ml", "precio": 20 },
+    { "nombre": "Refresco de cola", "presentacion": "2 L", "precio": 38 },
+    { "nombre": "Leche entera", "presentacion": "1 L", "precio": 29 },
+    { "nombre": "Huevo blanco", "presentacion": "1 kg", "precio": 48 },
+    { "nombre": "Tortilla de maíz", "presentacion": "1 kg", "precio": 24 },
+    { "nombre": "Frijol negro", "presentacion": "1 kg", "precio": 36 },
+    { "nombre": "Arroz", "presentacion": "1 kg", "precio": 30 },
+    { "nombre": "Azúcar estándar", "presentacion": "1 kg", "precio": 32 },
+    { "nombre": "Aceite vegetal", "presentacion": "1 L", "precio": 42 },
+    { "nombre": "Pan de caja", "presentacion": "680 g", "precio": 52 },
+    { "nombre": "Papas fritas", "presentacion": "45 g", "precio": 19 },
+    { "nombre": "Galletas", "presentacion": "paquete", "precio": 18 },
+    { "nombre": "Jabón de lavandería", "presentacion": "1 kg", "precio": 38 },
+    { "nombre": "Papel higiénico", "presentacion": "4 rollos", "precio": 34 },
+    { "nombre": "Atún en agua", "presentacion": "140 g", "precio": 22 },
+    { "nombre": "Sopa instantánea", "presentacion": "64 g", "precio": 15 },
+    { "nombre": "Café soluble", "presentacion": "120 g", "precio": 75 },
+    { "nombre": "Agua natural", "presentacion": "1 L", "precio": 14 }
+  ]
+}
