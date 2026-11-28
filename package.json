@@ -1,0 +1,12 @@
+{
+  "name": "caja-viva",
+  "private": true,
+  "license": "MIT",
+  "workspaces": ["shared", "web", "backend"],
+  "scripts": {
+    "sync-idl": "npm run sync-idl -w @caja-viva/shared",
+    "dev:web": "npm run dev -w @caja-viva/web",
+    "dev:backend": "npm run dev -w @caja-viva/backend",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
