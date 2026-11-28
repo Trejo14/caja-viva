@@ -17,6 +17,24 @@ El tendero dice *“cóbrale 45 pesos”* y aparece un QR de Solana Pay; al paga
 
 ---
 
+## Descargar e instalar el APK en Android
+
+No necesitas compilar nada para probar la app en un celular **Android**:
+
+1. **Descarga el archivo `.apk` (~73 MB):**
+   - Desde el navegador de tu Android abre el enlace directo: **[Descargar APK de Caja Viva](https://expo.dev/artifacts/eas/mt8u_Gj16t_EyMFgv08mSds5yAwyiDwiFHXnmM7Dw7c.apk)**
+   - *(También puedes abrir la [página del build en Expo](https://expo.dev/accounts/asapadolfs-team/projects/caja-viva/builds/7ff85986-b0f0-4938-b7ea-28ed11ec61d6) desde tu computadora y escanear el código QR con la cámara del celular).*
+2. **Instala el APK:**
+   - Abre el archivo descargado desde la barra de notificaciones o la carpeta **Descargas**.
+   - Si Android pide permiso para instalar desde el navegador, toca **Configuración** → activa **Confiar en esta fuente / Permitir desde esta fuente** y confirma **Instalar**.
+   - Si aparece el aviso de *Play Protect* (por ser un APK de hackathon fuera de Google Play), toca **Más detalles** → **Instalar de todas formas**.
+3. **Abre Caja Viva y acepta el micrófono:**
+   - Concede el permiso de **Micrófono** al iniciar. El APK ya viene preconfigurado con el backend en Railway, la web en Vercel y la **tienda de demo en Solana Devnet** (`EZfzjqgu3REkwFWTAMEZEkhuLFcRC61NFB8MFiwmWDzm`).
+4. **Para escanear y pagar en la demo (Solana Devnet):**
+   - Instala **[Phantom](https://play.google.com/store/apps/details?id=app.phantom)** o **[Solflare](https://play.google.com/store/apps/details?id=com.solflare.mobile)** en Android y activa **Devnet** (*Configuración → Ajustes de desarrollador → Modo de prueba → Solana Devnet*).
+
+---
+
 ## Arquitectura
 
 ```
@@ -171,6 +189,8 @@ Cómo funciona:
 **Railway:** el servicio usa la raíz del repo; `railway.json` ya trae los comandos de build y de arranque. Agrega las variables de `.env.example` y define `PUBLIC_URL` con el dominio que te asigne Railway.
 
 ### 5. App Android (`/mobile`)
+
+> Si solo quieres instalar la app lista para usar en tu celular, sigue la sección **[Descargar e instalar el APK en Android](#descargar-e-instalar-el-apk-en-android)** de arriba. Para compilarla tú mismo desde el código fuente:
 
 ```bash
 cd mobile
