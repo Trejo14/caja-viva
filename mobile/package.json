@@ -1,0 +1,40 @@
+{
+  "name": "caja-viva-mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@anchor-lang/core": "^1.2.2",
+    "@solana-mobile/mobile-wallet-adapter-protocol": "^3.0.2",
+    "@solana-mobile/mobile-wallet-adapter-protocol-web3js": "^3.0.2",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "bn.js": "^5.2.5",
+    "buffer": "^6.0.3",
+    "expo": "~58.1.0",
+    "expo-audio": "~58.0.12",
+    "expo-constants": "~58.0.16",
+    "expo-dev-client": "~58.0.22",
+    "expo-speech": "~58.0.4",
+    "expo-status-bar": "~58.0.5",
+    "process": "^0.11.10",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-get-random-values": "^2.1.0",
+    "react-native-qrcode-svg": "^6.3.56",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "build:apk": "eas build -p android --profile preview"
+  },
+  "private": true,
+  "license": "MIT"
+}
