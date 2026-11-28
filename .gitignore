@@ -20,3 +20,4 @@ mobile/android/
 mobile/ios/
 *.apk
 backend/audio-cache/
+*.tsbuildinfo

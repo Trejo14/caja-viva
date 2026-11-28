@@ -1,26 +1,107 @@
 @import "tailwindcss";
 
+/* Caja Viva — lienzo blanco editorial, tinta negra, superficies avena y paneles espresso. */
 :root {
-  --bg: #0b1020;
-  --card: #141b33;
-  --ink: #f8fafc;
-  --muted: #a5b0cf;
-  --brand: #facc15;
-  --ok: #22c55e;
-  --bad: #f87171;
+  --paper: #ffffff;
+  --ink: #000000;
+  --near-black: #111111;
+  --muted: #595959;
+  --soft: #919191;
+  --oat: #f7f4f1;
+  --oat-line: #ece6e0;
+  --ledger: #3b281d;
+  --espresso: #211006;
+  --espresso-2: #2e1a0e;
+  --copper: #e07122;
+  --terracotta: #d66733;
+  --ok: #1e681d;
+  --ok-dot: #288a26;
+  --warn: #8b6900;
+  --bad: #99001c;
+  --ok-soft: #e9f2e8;
+  --warn-soft: #f6f0dc;
+  --bad-soft: #f8e6e9;
+  --mono: var(--font-mono), "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+html {
+  color-scheme: light;
 }
 
 body {
-  background: var(--bg);
+  background: var(--paper);
   color: var(--ink);
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-sans), Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  letter-spacing: -0.011em;
+  -webkit-font-smoothing: antialiased;
 }
 
-.card {
-  background: var(--card);
-  border-radius: 1.5rem;
-  padding: 1.5rem;
+::selection {
+  background: var(--ledger);
+  color: var(--paper);
 }
+
+/* ---------- tipografía */
+
+.display {
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+}
+
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.eyebrow-muted { color: var(--muted); }
+
+.mono {
+  font-family: var(--mono);
+}
+
+.link {
+  color: var(--copper);
+  font-weight: 500;
+  text-underline-offset: 3px;
+}
+.link:hover { text-decoration: underline; }
+
+/* ---------- superficies */
+
+.card {
+  background: var(--oat);
+  border-radius: 16px;
+  padding: 1.75rem;
+}
+@media (min-width: 640px) {
+  .card { padding: 2.25rem; }
+}
+
+.panel {
+  background: var(--espresso);
+  color: var(--paper);
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: rgb(255 255 255 / 0.08) 0 1px 0 0 inset;
+}
+.panel .eyebrow { color: rgb(255 255 255 / 0.7); }
+
+.frame {
+  border: 1px solid var(--oat-line);
+  border-radius: 16px;
+  background: var(--paper);
+}
+
+/* ---------- botones (píldoras) */
 
 .btn {
   display: inline-flex;
@@ -28,12 +109,133 @@ body {
   justify-content: center;
   gap: 0.5rem;
   width: 100%;
-  border-radius: 1rem;
-  padding: 1.1rem 1.25rem;
-  font-weight: 800;
-  font-size: 1.25rem;
-  background: var(--brand);
-  color: #111827;
+  border-radius: 9999px;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.0125em;
+  background: var(--ledger);
+  color: var(--paper);
+  box-shadow: rgb(255 255 255 / 0.08) 0 1px 0 0 inset;
+  transition: background 0.15s ease, opacity 0.15s ease;
+  cursor: pointer;
 }
-.btn:disabled { opacity: 0.5; }
-.btn-ghost { background: transparent; color: var(--ink); border: 2px solid #334155; }
+.btn:hover:not(:disabled) { background: #4a3326; }
+.btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.btn:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+.btn-ghost {
+  background: var(--oat);
+  color: var(--ink);
+  box-shadow: none;
+}
+.btn-ghost:hover:not(:disabled) { background: #efe9e3; }
+
+.btn-light {
+  background: var(--paper);
+  color: var(--ink);
+}
+.btn-light:hover:not(:disabled) { background: #f2eee9; }
+
+/* ---------- formularios */
+
+.field {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--oat-line);
+  background: var(--paper);
+  padding: 0.85rem 1rem;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.field::placeholder { color: var(--soft); }
+.field:focus, .field:focus-within {
+  border-color: var(--ledger);
+  box-shadow: 0 0 0 3px rgb(59 40 29 / 0.1);
+}
+
+/* ---------- listas */
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0.25rem;
+  border-top: 1px solid var(--oat-line);
+  transition: background 0.15s ease;
+}
+.row:hover { background: rgb(0 0 0 / 0.02); }
+li:first-child > .row { border-top: 0; }
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  border-radius: 9999px;
+  font-weight: 500;
+  background: var(--paper);
+  border: 1px solid var(--oat-line);
+  color: var(--ledger);
+}
+
+.icon-tile {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  border-radius: 9999px;
+  background: var(--paper);
+  border: 1px solid var(--oat-line);
+  color: var(--ink);
+}
+
+/* ---------- estado */
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  padding: 0.2rem 0.65rem;
+  font-family: var(--mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.pill-ok { background: var(--ok-soft); color: var(--ok); }
+.pill-bad { background: var(--bad-soft); color: var(--bad); }
+.pill-warn { background: var(--warn-soft); color: var(--warn); }
+.pill-muted { background: var(--oat); color: var(--muted); }
+.pill-dark { background: rgb(255 255 255 / 0.1); color: var(--paper); }
+
+.dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 9999px;
+  background: currentColor;
+}
+.pill-ok .dot { background: var(--ok-dot); }
+.dot-live { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: 0.3; } }
+
+/* ---------- wallet adapter como píldora café */
+
+.wallet-adapter-button-trigger {
+  background: var(--ledger) !important;
+  border-radius: 9999px !important;
+  font-family: inherit !important;
+  font-weight: 500 !important;
+  font-size: 0.95rem !important;
+  height: 2.75rem !important;
+  padding: 0 1.25rem !important;
+}
+.wallet-adapter-button-trigger:hover { background: #4a3326 !important; }
+.wallet-adapter-modal-wrapper { background: var(--espresso) !important; border-radius: 16px !important; }

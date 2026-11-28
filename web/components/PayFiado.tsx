@@ -5,6 +5,7 @@ import { encodeURL } from "@solana/pay";
 import { useConnection, useWallet } from "@solana/wallet-adapter-react";
 import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 import QRCode from "qrcode";
+import { IconCheck } from "@/components/Icons";
 
 type Props = { store: string; customer: string; owedUsdc: number; owedPesos: number };
 
@@ -67,10 +68,10 @@ export function PayFiado({ store, customer, owedUsdc, owedPesos }: Props) {
 
   if (status === "paid") {
     return (
-      <div className="card text-center">
-        <p className="text-5xl">✅</p>
-        <p className="text-3xl font-black text-[color:var(--ok)]">¡Pago recibido!</p>
-        <p className="text-lg text-[color:var(--muted)]">Gracias. Tu reputación ya se actualizó.</p>
+      <div className="card space-y-3 text-center">
+        <IconCheck className="mx-auto h-12 w-12 text-[color:var(--ok-dot)]" />
+        <p className="display text-4xl">Pago recibido.</p>
+        <p className="text-[color:var(--muted)]">Gracias. Tu reputación ya se actualizó.</p>
       </div>
     );
   }
@@ -82,23 +83,32 @@ export function PayFiado({ store, customer, owedUsdc, owedPesos }: Props) {
           Pagar ${owedPesos} con mi wallet
         </a>
       ) : (
-        <>
-          <div className="flex justify-center">
-            <WalletMultiButton />
-          </div>
-          <button className="btn" disabled={!publicKey || status === "sending"} onClick={payWithWallet}>
-            {status === "sending" ? "Firmando…" : `Pagar $${owedPesos}`}
-          </button>
-          {qr && (
-            <div className="card text-center space-y-2">
-              <p className="text-[color:var(--muted)]">o escanea con la wallet de tu celular</p>
-              <img src={qr} alt="QR de Solana Pay" className="mx-auto rounded-xl bg-white p-2" />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="card flex flex-col gap-4">
+            <p className="eyebrow">Con tu wallet</p>
+            <p className="text-sm text-[color:var(--muted)]">Conecta Phantom o Solflare en este navegador.</p>
+            <div className="mt-auto space-y-3">
+              <WalletMultiButton />
+              <button className="btn" disabled={!publicKey || status === "sending"} onClick={payWithWallet}>
+                {status === "sending" ? "Firmando…" : `Pagar $${owedPesos}`}
+              </button>
             </div>
-          )}
-        </>
+          </div>
+          <div className="card flex flex-col items-center gap-4 text-center">
+            <p className="eyebrow self-start">Desde tu celular</p>
+            {qr && <img src={qr} alt="QR de Solana Pay" className="w-44 rounded-xl bg-white p-2" />}
+            <p className="mono text-[11px] uppercase text-[color:var(--muted)]">Escanea con tu wallet</p>
+          </div>
+        </div>
       )}
-      {status === "waiting" && <p className="text-center text-xl">Confirmando en Solana…</p>}
-      {error && <p className="text-center text-lg text-[color:var(--bad)]">{error}</p>}
+      {status === "waiting" && (
+        <p className="flex items-center justify-center gap-2 text-[color:var(--muted)]">
+          <span className="pill pill-warn">
+            <span className="dot dot-live" /> Confirmando en Solana…
+          </span>
+        </p>
+      )}
+      {error && <p className="text-center text-[color:var(--bad)]">{error}</p>}
     </div>
   );
 }
