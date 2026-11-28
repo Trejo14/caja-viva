@@ -4,6 +4,15 @@ use anchor_spl::token::{self, Mint, Token, TokenAccount, TransferChecked};
 
 declare_id!("HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1");
 
+#[cfg(not(feature = "no-entrypoint"))]
+solana_security_txt::security_txt! {
+    name: "Caja Viva",
+    project_url: "https://caja-viva-ten.vercel.app",
+    contacts: "link:https://github.com/Trejo14/caja-viva/issues",
+    policy: "https://github.com/Trejo14/caja-viva/blob/main/LICENSE",
+    source_code: "https://github.com/Trejo14/caja-viva"
+}
+
 pub const DAY: i64 = 86_400;
 pub const MAX_NAME: usize = 32;
 
