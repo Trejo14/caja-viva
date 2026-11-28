@@ -7,7 +7,7 @@ El tendero dice *“cóbrale 45 pesos”* y aparece un QR de Solana Pay; al paga
 | | |
 |---|---|
 | **Program ID (devnet)** | [`HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1`](https://explorer.solana.com/address/HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1?cluster=devnet) |
-| **Demo en vivo (web)** | _pendiente: URL de Vercel_ |
+| **Demo en vivo (web)** | [`https://caja-viva-ten.vercel.app`](https://caja-viva-ten.vercel.app) |
 | **APK Android** | _pendiente: link de EAS Build_ |
 | **Licencia** | [MIT](LICENSE) |
 

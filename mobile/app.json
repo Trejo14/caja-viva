@@ -19,7 +19,10 @@
       "predictiveBackGestureEnabled": false,
       "package": "mx.cajaviva.app",
       "permissions": [
-        "android.permission.RECORD_AUDIO"
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
       ]
     },
     "web": {
@@ -34,6 +37,12 @@
       ]
     ],
     "scheme": "cajaviva",
-    "backgroundColor": "#0b1020"
+    "backgroundColor": "#0b1020",
+    "extra": {
+      "eas": {
+        "projectId": "33089ed0-ec27-41e3-acc0-4a3cdc6dec3b"
+      }
+    },
+    "owner": "asapadolfs-team"
   }
 }
