@@ -5,7 +5,7 @@
  * IDL can be found at `target/idl/caja_viva.json`.
  */
 export type CajaViva = {
-  "address": "ByrL3v7SAGnYbG2byomvoLAh8T4aSbqyncimC4h43RfN",
+  "address": "HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1",
   "metadata": {
     "name": "cajaViva",
     "version": "0.1.0",

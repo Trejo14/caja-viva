@@ -2,7 +2,7 @@ use anchor_lang::prelude::*;
 use anchor_spl::associated_token::AssociatedToken;
 use anchor_spl::token::{self, Mint, Token, TokenAccount, TransferChecked};
 
-declare_id!("ByrL3v7SAGnYbG2byomvoLAh8T4aSbqyncimC4h43RfN");
+declare_id!("HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1");
 
 pub const DAY: i64 = 86_400;
 pub const MAX_NAME: usize = 32;

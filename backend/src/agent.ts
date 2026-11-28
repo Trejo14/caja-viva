@@ -16,7 +16,12 @@ import { precioSugerido } from "./prices.js";
 import { speak } from "./voice.js";
 import { sendReminder } from "./notify.js";
 
-const anthropic = new Anthropic();
+let _anthropic: Anthropic | null = null;
+function getAnthropic(): Anthropic {
+  const apiKey = process.env.ANTHROPIC_API_KEY?.trim();
+  if (!apiKey) throw new Error("Falta ANTHROPIC_API_KEY");
+  return (_anthropic ??= new Anthropic({ apiKey }));
+}
 
 // ------------------------------------------------------------------ tipos de acción
 
@@ -265,7 +270,7 @@ export async function handleUtterance(storeAddr: string, texto: string): Promise
 
   let respuesta = "";
   for (let i = 0; i < 5; i++) {
-    const res = await anthropic.beta.messages.create({
+    const res = await getAnthropic().beta.messages.create({
       model: config.claudeModel,
       max_tokens: 4096,
       system: SYSTEM,

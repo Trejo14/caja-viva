@@ -6,7 +6,10 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-caja_viva = "ByrL3v7SAGnYbG2byomvoLAh8T4aSbqyncimC4h43RfN"
+caja_viva = "HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1"
+
+[programs.devnet]
+caja_viva = "HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1"
 
 [provider]
 cluster = "localnet"

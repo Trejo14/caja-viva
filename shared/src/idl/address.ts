@@ -1,1 +1,1 @@
-export const PROGRAM_ADDRESS = "ByrL3v7SAGnYbG2byomvoLAh8T4aSbqyncimC4h43RfN";
+export const PROGRAM_ADDRESS = "HibFUUddAfwthdEis8nrgFVCYYf6dPAuwaaRD96D4oU1";
